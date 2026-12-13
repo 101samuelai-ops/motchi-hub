@@ -1,9 +1,14 @@
-# Install Motchi Hub
+# Motchi Hub Downloads
 
-The downloads repository is public. Download the current release directly from the [Motchi Hub releases](https://github.com/101samuelai-ops/Motchi-Hub-Downloads/releases) page.
+Public installers and mobile companion downloads for **Motchi Hub**. Source code lives in [`101samuelai-ops/Motchi`](https://github.com/101samuelai-ops/Motchi).
 
-- **Windows x64**. Download [Motchi-Hub-0.23.5-windows-x64.exe](https://github.com/101samuelai-ops/Motchi-Hub-Downloads/releases/download/v0.23.5/Motchi-Hub-0.23.5-windows-x64.exe) and run the installer.
-- **Mac with Apple Silicon**. Download the macOS ZIP, unzip it, and drag Motchi Hub to Applications.
-- **Linux x64**. Download the AppImage, make it executable, and open it. If your desktop lacks FUSE support, set APPIMAGE_EXTRACT_AND_RUN=1.
+| Folder | Target | What's inside |
+| --- | --- | --- |
+| [`hub/`](hub/) | macOS / Windows / Linux | Desktop Hub installer links & release notes |
+| [`phone/`](phone/) | Android (`io.motchi.phone`) | Signed `Motchi-Phone.apk`, SHA-256 checksum, and install/update instructions |
+| [`ipad/`](ipad/) | iPad & iPhone (Safari PWA) | Home Screen web app setup guide & static `pwa/` assets |
 
-For in-app updates, install [GitHub CLI](https://cli.github.com/) and sign in on the machine that runs Motchi. Open Settings -> Updates when a newer version is available. Existing preview users can install the first public beta manually from the release page.
+## Quick Links
+- **Latest Android APK:** https://github.com/101samuelai-ops/motchi-hub/releases/latest/download/Motchi-Phone.apk
+- **Android Checksum:** https://github.com/101samuelai-ops/motchi-hub/releases/latest/download/Motchi-Phone.apk.sha256
+- **All Releases:** https://github.com/101samuelai-ops/motchi-hub/releases
