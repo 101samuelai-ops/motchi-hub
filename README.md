@@ -66,7 +66,7 @@ Track checklists and agent updates in one calm conversation, and assign **Planne
 
 <p align="center">
   <img src="media/demos/phone-qr-sync.webp" alt="Motchi Hub Device Connection paired with the native Motchi Phone Android app scanning a QR code with its live portrait viewfinder, verifying the invite, and sending an encrypted reply" width="840"><br>
-  <sub>Motchi Phone Android APK (0.23.22-phone.9): 9-digit pairing code, live portrait QR viewfinder, and encrypted relay chat</sub>
+  <sub>Motchi Phone Android APK (0.23.22-phone.10): 9-digit pairing code, live portrait QR viewfinder, and encrypted relay chat</sub>
 </p>
 
 - **One-use 5-minute QR pairing:** Native Android APK with an offline portrait ZXing live QR scanner (9-digit pairing code, live `Scan QR`, or `QR photo`), plus installable iPhone &amp; iPad Safari web app.
@@ -111,7 +111,7 @@ Motchi Hub also monitors sessions and/or quotas for: **Kimi Code**, **TRAE / TRA
 
 ### Quick Links
 
-- **Android APK (`0.23.22-phone.9`, code 13):** [Download Motchi-Phone.apk](https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk)
+- **Android APK (`0.23.22-phone.10`, code 14):** [Download Motchi-Phone.apk](https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk)
 - **All Desktop Releases:** [github.com/101samuelai-ops/motchi-hub/releases](https://github.com/101samuelai-ops/motchi-hub/releases)
 - **Source Repository:** [github.com/101samuelai-ops/Motchi](https://github.com/101samuelai-ops/Motchi)
 
