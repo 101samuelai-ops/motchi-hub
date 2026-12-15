@@ -1,11 +1,10 @@
 # Motchi Phone (Android APK)
 
-- **Download (`0.23.22-phone.11`, code 15):** https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk
+- **Download (`0.23.22-phone.12`, code 16):** https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk
 - **Package ID:** `io.motchi.phone` (`minSdk=26`, `targetSdk=35`)
-- **SHA-256:** `c3530bf0fd6a092cbb097c757987e4b5652577110d21448c1aa59b7be10edb85`
+- **SHA-256:** `3fc48ee852e4e9f7fe01f34000927fcf6cf333ef526cc7541771d4cbef60f218`
 - **Signer SHA-256:** `f7ce32125d1f6192f95bc3db31f7153b6a917193be58bd1b8bc86950831ab761` (APK Signature Scheme v2)
 
-## Pairing
-1. **9-digit pairing code:** Just enter the 9-digit code shown in Motchi Hub **Device Connection** — no relay URL needed.
-2. **Scan QR:** Live portrait offline ZXing camera viewfinder (`QrScanActivity`). Accepts `motchi://pair#…`, `https://…/phone/#…`, and `https://…/phone#…`.
-3. **QR photo:** Pick a saved QR screenshot to decode offline.
+## Features
+- **Login Gate:** Pair directly with just the **9-digit pairing code** (no Relay URL needed), live **Scan QR** (`QrScanActivity`), or **QR photo**.
+- **Desktop Parity:** 4 bottom tabs (**Chat**, **Agents**, **Orchestra**, **Settings**) + slide drawer, synced General Chat, Agent Destination Island, **Orchestra gallery** with animated vertical Paper Plane handoffs, and instant zero-popup send.
