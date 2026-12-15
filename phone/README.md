@@ -1,14 +1,19 @@
 # Motchi Phone (Android APK)
 
 - **Package ID:** `io.motchi.phone`
-- **Version:** `0.23.22-phone.3` (`versionCode=7`, `minSdk=26`, `targetSdk=35`)
+- **Version:** `0.23.22-phone.4` (`versionCode=8`, `minSdk=26`, `targetSdk=35`)
 - **Permanent direct download:** https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk
 - **Release download (v0.23.22):** https://github.com/101samuelai-ops/motchi-hub/releases/download/v0.23.22/Motchi-Phone.apk
 - **Checksum file:** [`Motchi-Phone.apk.sha256`](Motchi-Phone.apk.sha256)
-- **SHA-256:** `4c03f4d96d8a3cc3d034b176239ee81f0f39624870cbd4ed3604aca0e4dea230`
+- **SHA-256:** `a7f228a1fa06dd40663409df713670a4431a5aa706df4ff1109764c4b51d76c5`
 - **Signer SHA-256:** `f7ce32125d1f6192f95bc3db31f7153b6a917193be58bd1b8bc86950831ab761` (APK Signature Scheme v2)
 
-## Pairing & Updates
-- **Live QR scanner:** Tap **Scan QR** to open the portrait live camera viewfinder (offline ZXing `zxing-android-embedded`, no Google Play Services required). Point at the Motchi pairing QR — no photo button needed.
-- **Paste link / Pick QR screenshot:** Also available right on the pairing screen with a normal URI keyboard.
-- **In-place updates:** If you already have `0.23.22-phone.2` (`code 6`), tap **Check for update** right inside Motchi to update in-place via `PackageInstaller.Session`.
+## Ways to Pair
+1. **8-digit code:** Enter your relay URL (remembered after first use) + the 8-digit pairing code shown in Motchi Hub **Device Connection**.
+2. **Live QR scan:** Tap **Scan QR** for the portrait offline ZXing camera viewfinder (no Google Play Services required).
+3. **QR screenshot:** Tap **Pick QR screenshot** to decode a saved image offline.
+4. **Paste link:** Tap **Paste link** (normal URI keyboard, never a secure password keyboard).
+
+## Real-Time Messaging & Updates
+- Polls every **2 seconds** while viewing a chat (encrypted AES-GCM/HKDF envelope + durable `/api/result` receipt recovery).
+- **Check for update** updates in-place via `PackageInstaller.Session` with SHA-256 verification.
