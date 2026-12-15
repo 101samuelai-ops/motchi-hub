@@ -66,10 +66,10 @@ Track checklists and agent updates in one calm conversation, and assign **Planne
 
 <p align="center">
   <img src="media/demos/phone-qr-sync.webp" alt="Motchi Hub Device Connection paired with the native Motchi Phone Android app scanning a QR code with its live portrait viewfinder, verifying the invite, and sending an encrypted reply" width="840"><br>
-  <sub>Motchi Phone Android APK (0.23.22-phone.3): live portrait QR viewfinder, explicit invite review, and encrypted relay chat</sub>
+  <sub>Motchi Phone Android APK (0.23.22-phone.7): 9-digit pairing code, live portrait QR viewfinder, and encrypted relay chat</sub>
 </p>
 
-- **One-use 5-minute QR pairing:** Native Android APK with an offline portrait ZXing live QR scanner (`Scan QR`, `Paste link`, or `Pick QR screenshot`), plus installable iPhone &amp; iPad Safari web app.
+- **One-use 5-minute QR pairing:** Native Android APK with an offline portrait ZXing live QR scanner (9-digit pairing code, live `Scan QR`, or `QR photo`), plus installable iPhone &amp; iPad Safari web app.
 - **End-to-end encrypted relay:** AES-256-GCM packets over Cloudflare HTTPS relay or nearby TLS with revocable 30-day device keys — zero VPN or router setup.
 - **Your Mac stays in charge:** Check agent context rings, dictate on-device, and send follow-up replies with verified delivery receipts while local tools never leave your desktop.
 
@@ -111,9 +111,8 @@ Motchi Hub also monitors sessions and/or quotas for: **Kimi Code**, **TRAE / TRA
 
 ### Quick Links
 
-- **Latest Android APK:** [Download Motchi-Phone.apk](https://github.com/101samuelai-ops/motchi-hub/releases/latest/download/Motchi-Phone.apk)
-- **Android Checksum:** [Motchi-Phone.apk.sha256](https://github.com/101samuelai-ops/motchi-hub/releases/latest/download/Motchi-Phone.apk.sha256)
-- **All Releases:** [github.com/101samuelai-ops/motchi-hub/releases](https://github.com/101samuelai-ops/motchi-hub/releases)
+- **Android APK (`0.23.22-phone.7`, code 11):** [Download Motchi-Phone.apk](https://github.com/101samuelai-ops/motchi-hub/raw/main/phone/Motchi-Phone.apk)
+- **All Desktop Releases:** [github.com/101samuelai-ops/motchi-hub/releases](https://github.com/101samuelai-ops/motchi-hub/releases)
 - **Source Repository:** [github.com/101samuelai-ops/Motchi](https://github.com/101samuelai-ops/Motchi)
 
 ---
